@@ -6,3 +6,4 @@
   * Address potential problems in gslab_scons [raised during a testing review](https://github.com/gslab-econ/gslab_python/pull/49#issuecomment-284099311).
   * Consider adding integration tests for gslab_scons builders. Be mindful of Windows-specific issues. 
   * We should use ZIP 64 compression in the release script. Found in gslab-econ/congress_text#177.
+  * Allow user-specific local release directories 
