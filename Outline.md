@@ -8,3 +8,4 @@
   * We should use ZIP 64 compression in the release script. Found in gslab-econ/congress_text#177.
   * Allow user-specific local release directories 
   * Allow users to turn off size warnings for certain files (see [here](https://github.com/gslab-econ/gslab_python/pull/60#issuecomment-294624131)).
+  * Skip implicit command dependencies in LyX scanner when they're in a note.  
