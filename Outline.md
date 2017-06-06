@@ -9,5 +9,4 @@
   * Allow user-specific local release directories 
   * Allow users to turn off size warnings for certain files (see [here](https://github.com/gslab-econ/gslab_python/pull/60#issuecomment-294624131)).
   * Skip implicit command dependencies in LyX scanner when they're in a note.  
-  * Edit `gslab_scons.build_matlab()` to fix its incompatibility with `scons` parallelization 
-    (see [here](https://github.com/gslab-econ/divergence/pull/8#issuecomment-306554758)).
+  * Edit `gslab_scons.build_matlab()` to fix its incompatibility with `scons` parallelization (see [here](https://github.com/gslab-econ/divergence/pull/8#issuecomment-306554758)).
