@@ -1,4 +1,4 @@
-# Improvements
+## Improvements
 
   *  Consider adding functionality to print SCons tree in state_of_repo logger (see [here](https://github.com/gslab-econ/gslab_python/issues/34#issuecomment-275198373)). 
   *  Create tool/emitter to specify raw data downloads as sources 'dynamically' (see [here](https://github.com/gslab-econ/gslab_python/issues/27#issuecomment-277489137)). 
@@ -10,3 +10,6 @@
   * Allow users to turn off size warnings for certain files (see [here](https://github.com/gslab-econ/gslab_python/pull/60#issuecomment-294624131)).
   * Skip implicit command dependencies in LyX scanner when they're in a note.  
   * Edit `gslab_scons.build_matlab()` to fix its incompatibility with `scons` parallelization (see [here](https://github.com/gslab-econ/divergence/pull/8#issuecomment-306554758)).
+
+## External testing
+* Include Tobias Schmidt (postdoc of Susan Athey) in next round of review. 
