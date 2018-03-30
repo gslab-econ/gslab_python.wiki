@@ -12,4 +12,9 @@
   * Add functionality to reconfigure user's cache (see [here](https://github.com/gslab-econ/gslab_python/issues/71)).
 
 ## External testing
-* Include Tobias Schmidt (postdoc of Susan Athey) in next round of review. 
+* Include Tobias Schmidt (postdoc of Susan Athey) in next round of review.
+
+## Testings
+
+Write integration tests. (see #100, reopen that task when we are ready to work on it)
+Update unit tests. (see #112, reopen that task when we are ready to work on it)
