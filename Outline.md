@@ -22,4 +22,4 @@ Update unit tests. (see #112, reopen that task when we are ready to work on it)
 
 ## Next Release
 
-- Changed made in #159 (removing an argument from start_log) will require an update to template specified [here](https://github.com/gslab-econ/gslab_python/issues/159#issuecomment-413978353). 
+- Changes made in #159 (removing an argument from start_log) will require an update to template specified [here](https://github.com/gslab-econ/gslab_python/issues/159#issuecomment-413978353). 
